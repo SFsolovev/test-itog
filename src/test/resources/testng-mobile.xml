@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile tests (Wikipedia)">
+    <test name="Mobile">
+        <classes>
+            <class name="tests.mobile.WikipediaTest"/>
+        </classes>
+    </test>
+</suite>

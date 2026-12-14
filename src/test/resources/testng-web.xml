@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web tests (demoqa)">
+    <test name="Web">
+        <classes>
+            <class name="tests.web.HomePageTest"/>
+            <class name="tests.web.NavigationTest"/>
+            <class name="tests.web.TextBoxTest"/>
+            <class name="tests.web.WebTablesTest"/>
+        </classes>
+    </test>
+</suite>

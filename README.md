@@ -135,4 +135,4 @@ mvn clean test -Dheadless=true
 - Windows 11, Java 21, Chrome 158
 - Appium 4.1.0, UiAutomator2 10.8.6
 - Эмулятор Pixel 6, Android 14 (API 34)
-- Wikipedia для Android, версия: _указать версию из имени APK_
+- Wikipedia для Android, версия: wikipedia-50624-r-2026-12-11.apk

@@ -95,12 +95,7 @@ src/test/resources/
 
 ## Запуск веб-тестов
 
-```bash
-mvn clean test
-mvn clean test -Dbrowser=firefox
-mvn clean test -Dheadless=true
-```
-Или в IDEA: правый клик по `src/test/resources/testng-web.xml` → Run.
+В IDEA: правый клик по `src/test/resources/testng-web.xml` → Run.
 
 ## Запуск мобильных тестов
 

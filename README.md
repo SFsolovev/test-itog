@@ -113,10 +113,7 @@ src/test/resources/
    appium
    ```
 4. Запустить тесты:
-   ```bash
-   mvn clean test -Dsuite=mobile
-   ```
-   Или в IDEA: правый клик по `src/test/resources/testng-mobile.xml` → Run.
+   В IDEA: правый клик по `src/test/resources/testng-mobile.xml` → Run.
 
 Перед запуском закройте сессию Appium Inspector, если она открыта.
 
